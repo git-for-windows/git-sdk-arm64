@@ -1,0 +1,46 @@
+%NAME%
+mingw-w64-clang-aarch64-libc++
+
+%VERSION%
+23.1.6-2
+
+%BASE%
+mingw-w64-libc++
+
+%DESC%
+C++ Standard Library (headers) (mingw-w64)
+
+%URL%
+https://libcxx.llvm.org/
+
+%ARCH%
+any
+
+%BUILDDATE%
+1795874835
+
+%INSTALLDATE%
+1796041009
+
+%PACKAGER%
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/46152701809/job/141002566058)
+
+%SIZE%
+18762572
+
+%GROUPS%
+mingw-w64-clang-aarch64-toolchain
+
+%LICENSE%
+spdx:Apache-2.0 WITH LLVM-exception
+
+%VALIDATION%
+sha256
+pgp
+
+%DEPENDS%
+mingw-w64-clang-aarch64-libc++-runtime=23.1.6-2
+
+%XDATA%
+pkgtype=split
+

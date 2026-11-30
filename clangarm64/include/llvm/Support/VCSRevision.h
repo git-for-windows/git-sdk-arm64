@@ -1,2 +1,2 @@
-#define LLVM_REVISION R"(03e598cfadcd42a83086ab14036dcf1bdd81fd4e)"
+#define LLVM_REVISION R"(140358854ff501f4d2d9606c12d563162336c2bf)"
 #define LLVM_REPOSITORY R"(https://github.com/msys2/MINGW-packages)"

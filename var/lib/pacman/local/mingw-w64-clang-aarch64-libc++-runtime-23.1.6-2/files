@@ -1,0 +1,9 @@
+%FILES%
+clangarm64/
+clangarm64/bin/
+clangarm64/bin/libc++.dll
+clangarm64/share/
+clangarm64/share/licenses/
+clangarm64/share/licenses/libc++-runtime/
+clangarm64/share/licenses/libc++-runtime/LICENSE
+
