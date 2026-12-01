@@ -1,14 +1,14 @@
 %NAME%
-mingw-w64-clang-aarch64-git-svn
+mingw-w64-clang-aarch64-git-perl
 
 %VERSION%
-2.56.1.1-2
+2.56.1.2-1
 
 %BASE%
 mingw-w64-git
 
 %DESC%
-Subversion support for Git (mingw-w64)
+Perl module for Git (mingw-w64)
 
 %URL%
 https://gitforwindows.org/
@@ -17,16 +17,16 @@ https://gitforwindows.org/
 any
 
 %BUILDDATE%
-1794488330
+1796057688
 
 %INSTALLDATE%
-1794564600
+1796155308
 
 %PACKAGER%
 Johannes Schindelin <johannes.schindelin@gmx.de>
 
 %SIZE%
-377629
+91949
 
 %REASON%
 1
@@ -39,9 +39,11 @@ sha256
 pgp
 
 %DEPENDS%
-mingw-w64-clang-aarch64-git=2.56.1.1
-mingw-w64-clang-aarch64-git-perl=2.56.1.1
-subversion
+mingw-w64-clang-aarch64-git=2.56.1.2
+perl>=5.14.0
+perl-error
+perl-libwww
+perl-termreadkey
 
 %XDATA%
 pkgtype=split
