@@ -49,12 +49,17 @@ jobs:
           test "$(cygpath -aw /)" = "${{github.workspace}}\minimal-sdk" || exit 1
           cd "$GIT_ARTIFACTS_EXTRACT_LOCATION"/git/t &&
           make T="$(ls -S t[0-9]*.sh | awk '!((NR+${{matrix.nr}})%17)' | tr '\n' \ )" prove || {
+            artifact_dir=$(cygpath -u "$GITHUB_WORKSPACE")
             for d in trash*
             do
+              test -d "$d" || continue
               t=${d#trash directory.}
               echo ===========================
               echo Failed: $t.sh
               cat test-results/$t.out
+              tar czf "$artifact_dir/$t.trash.tar.gz" "$d" \
+                "test-results/$t.out" ||
+                echo "Could not archive $t"
             done
             exit 1
           }
@@ -63,6 +68,12 @@ jobs:
           GIT_TEST_OPTS: --verbose-log -x --no-chain-lint
           GIT_PROVE_OPTS: --timer --jobs 8
           NO_SVN_TESTS: 1
+      - name: upload failed tests
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: failed-tests-${{ matrix.nr }}-attempt-${{ github.run_attempt }}
+          path: ${{github.workspace}}/*.trash.tar.gz
   assorted-validations:
     runs-on: windows-11-arm
     steps:
