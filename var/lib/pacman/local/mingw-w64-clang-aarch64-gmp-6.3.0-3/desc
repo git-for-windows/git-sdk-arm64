@@ -1,0 +1,46 @@
+%NAME%
+mingw-w64-clang-aarch64-gmp
+
+%VERSION%
+6.3.0-3
+
+%BASE%
+mingw-w64-gmp
+
+%DESC%
+A free library for arbitrary precision arithmetic (mingw-w64)
+
+%URL%
+https://gmplib.org/
+
+%ARCH%
+any
+
+%BUILDDATE%
+1796836707
+
+%INSTALLDATE%
+1796958099
+
+%PACKAGER%
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48329593886/job/148394067519)
+
+%SIZE%
+2116957
+
+%REASON%
+1
+
+%LICENSE%
+spdx:LGPL-3.0-or-later AND GPL-2.0-or-later
+
+%VALIDATION%
+sha256
+pgp
+
+%DEPENDS%
+mingw-w64-clang-aarch64-cc-libs
+
+%XDATA%
+pkgtype=pkg
+
