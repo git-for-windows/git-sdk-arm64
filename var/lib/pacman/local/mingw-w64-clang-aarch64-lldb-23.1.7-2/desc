@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-lldb
 
 %VERSION%
-23.1.7-1
+23.1.7-2
 
 %BASE%
 mingw-w64-lldb
@@ -17,13 +17,13 @@ https://lldb.llvm.org/
 any
 
 %BUILDDATE%
-1796617847
+1797013150
 
 %INSTALLDATE%
-1796672853
+1797130871
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/47730227766/job/146337664031)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48845459158/job/150196497103)
 
 %SIZE%
 55767741

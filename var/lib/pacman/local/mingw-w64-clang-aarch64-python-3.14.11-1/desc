@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-python
 
 %VERSION%
-3.14.10-4
+3.14.11-1
 
 %BASE%
 mingw-w64-python
@@ -17,16 +17,16 @@ https://www.python.org/
 any
 
 %BUILDDATE%
-1794751986
+1797034616
 
 %INSTALLDATE%
-1794824232
+1797130871
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/43719287166/job/132827574951)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48894328844/job/150368781937)
 
 %SIZE%
-227653859
+229104160
 
 %REASON%
 1

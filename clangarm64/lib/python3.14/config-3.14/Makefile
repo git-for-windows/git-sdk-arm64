@@ -29,10 +29,10 @@ MODLIBS=           $(LOCALMODLIBS) $(BASEMODLIBS)
 
 # === Variables set by configure
 VERSION=	3.14
-srcdir=		../Python-3.14.10
-VPATH=		../Python-3.14.10
-abs_srcdir=	/c/W/B/src/build-CLANGARM64/../Python-3.14.10
-abs_builddir=	/c/W/B/src/build-CLANGARM64
+srcdir=		../Python-3.14.11
+VPATH=		../Python-3.14.11
+abs_srcdir=	/d/W/B/src/build-CLANGARM64/../Python-3.14.11
+abs_builddir=	/d/W/B/src/build-CLANGARM64
 
 
 CC=		clang
@@ -133,7 +133,7 @@ PY_CORE_LDFLAGS=$(PY_LDFLAGS) $(PY_LDFLAGS_NODIST)
 CFLAGS_ALIASING=
 # Compilation flags only for ceval.c.
 CFLAGS_CEVAL=
-RCFLAGS= -DFIELD3=10150 -O COFF
+RCFLAGS= -DFIELD3=11150 -O COFF
 
 
 # Machine-dependent subdirectories
@@ -160,10 +160,10 @@ host_exec_prefix= 	${exec_prefix}
 datarootdir=    ${prefix}/share
 
 # Locations needed for semi-native fixup of sysconfig.
-srcdir_b2h=		C:/W/B/src/Python-3.14.10
-abs_srcdir_b2h=		C:/W/B/src/Python-3.14.10
-abs_builddir_b2h=	C:/W/B/src/build-CLANGARM64
-prefix_b2h=		C:/M/msys64/clangarm64
+srcdir_b2h=		D:/W/B/src/Python-3.14.11
+abs_srcdir_b2h=		D:/W/B/src/Python-3.14.11
+abs_builddir_b2h=	D:/W/B/src/build-CLANGARM64
+prefix_b2h=		D:/M/msys64/clangarm64
 
 # Expanded directories
 BINDIR=		${exec_prefix}/bin
@@ -342,11 +342,11 @@ MODULE__CTYPES_STATE=yes
 MODULE__CTYPES_CFLAGS=-fno-strict-overflow 
 MODULE__CTYPES_LDFLAGS=-lffi -lole32 -loleaut32 -luuid
 MODULE__CURSES_STATE=yes
-MODULE__CURSES_CFLAGS=-DNCURSES_WIDECHAR -IC:/M/msys64/clangarm64/include/ncursesw
+MODULE__CURSES_CFLAGS=-DNCURSES_WIDECHAR -ID:/M/msys64/clangarm64/include/ncursesw
 MODULE__CURSES_LDFLAGS=-lncursesw -lsystre -ltre -lintl -liconv -lpcre2-posix
 
 MODULE__CURSES_PANEL_STATE=yes
-MODULE__CURSES_PANEL_CFLAGS=-IC:/M/msys64/clangarm64/include/ncursesw -DNCURSES_WIDECHAR -DNCURSES_WIDECHAR -IC:/M/msys64/clangarm64/include/ncursesw
+MODULE__CURSES_PANEL_CFLAGS=-ID:/M/msys64/clangarm64/include/ncursesw -DNCURSES_WIDECHAR -DNCURSES_WIDECHAR -ID:/M/msys64/clangarm64/include/ncursesw
 MODULE__CURSES_PANEL_LDFLAGS=-lpanelw -lncursesw -lsystre -ltre -lintl -liconv -lpcre2-posix
 
 MODULE__DECIMAL_STATE=yes
@@ -481,6 +481,7 @@ HOSTRUNNER=
 PYTHON_FOR_REGEN?=python3
 UPDATE_FILE=$(PYTHON_FOR_REGEN) $(srcdir)/Tools/build/update_file.py
 PYTHON_FOR_BUILD=./$(BUILDPYTHON) -E
+MODULE_CHECK_COMMAND=$(RUNSHARED) ./$(BUILDPYTHON) -E $(srcdir)/Tools/build/check_extension_modules.py --no-cross-compiling
 # Single-platform builds depend on $(BUILDPYTHON). Cross builds use an
 # external "build Python" and have an empty PYTHON_FOR_BUILD_DEPS.
 PYTHON_FOR_BUILD_DEPS=$(BUILDPYTHON)
@@ -827,6 +828,7 @@ LIBEXPAT_OBJS= \
 LIBEXPAT_HEADERS= \
 		Modules/expat/ascii.h \
 		Modules/expat/asciitab.h \
+		Modules/expat/entities.h \
 		Modules/expat/expat.h \
 		Modules/expat/expat_config.h \
 		Modules/expat/expat_external.h \
@@ -1824,7 +1826,7 @@ sharedmods: $(SHAREDMODS) pybuilddir.txt
 # dependency on BUILDPYTHON ensures that the target is run last
 .PHONY: checksharedmods
 checksharedmods: sharedmods $(PYTHON_FOR_BUILD_DEPS) $(BUILDPYTHON)
-	@$(RUNSHARED) $(PYTHON_FOR_BUILD) $(srcdir)/Tools/build/check_extension_modules.py
+	@$(MODULE_CHECK_COMMAND)
 
 .PHONY: rundsymutil
 rundsymutil: sharedmods $(PYTHON_FOR_BUILD_DEPS) $(BUILDPYTHON)
@@ -2117,6 +2119,7 @@ regen-unicodedata:
 # Regenerate all generated files
 
 # "clinic" is regenerated implicitly via "regen-global-objects".
+# Keep the list of targets to run manually in sync with Doc/using/configure.rst.
 .PHONY: regen-all
 regen-all: regen-cases regen-typeslots \
 	regen-token regen-ast regen-keyword regen-sre regen-frozen \
@@ -2656,7 +2659,7 @@ sharedinstall: all
 # Install the interpreter with $(VERSION) affixed
 # This goes into $(exec_prefix)
 .PHONY: altbininstall
-altbininstall: $(BUILDPYTHON) 
+altbininstall: all 
 	@for i in $(BINDIR) $(LIBDIR) $(VENVLAUNCHERDIR); \
 	do \
 		if test ! -d $(DESTDIR)$$i; then \
@@ -3028,7 +3031,7 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
 		do \
 			case $$i in \
 			*CVS) ;; \
-			*.py[co]) ;; \
+			*.pyc) ;; \
 			*.orig) ;; \
 			*~) ;; \
 			*) \
@@ -3443,7 +3446,7 @@ TAGS::
 .PHONY: pycremoval
 pycremoval:
 	-find $(srcdir) -depth -name '__pycache__' -exec rm -rf {} ';'
-	-find $(srcdir) -name '*.py[co]' -exec rm -f {} ';'
+	-find $(srcdir) -name '*.pyc' -exec rm -f {} ';'
 
 .PHONY: rmtestturds
 rmtestturds:
@@ -3469,7 +3472,7 @@ clean-retain-profile: pycremoval
 	find . -name '*.lst' -exec rm -f {} ';'
 	find build -name 'fficonfig.h' -exec rm -f {} ';' || true
 	find build -name '*.py' -exec rm -f {} ';' || true
-	find build -name '*.py[co]' -exec rm -f {} ';' || true
+	find build -name '*.pyc' -exec rm -f {} ';' || true
 	-rm -f pybuilddir.txt
 	-rm -f _bootstrap_python
 	-rm -rf web_example python.mjs python.wasm python*.symbols python*.map
