@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-brotli
 
 %VERSION%
-1.2.1-1
+1.2.1-2
 
 %BASE%
 mingw-w64-brotli
@@ -17,16 +17,16 @@ https://github.com/google/brotli
 any
 
 %BUILDDATE%
-1792738573
+1797172927
 
 %INSTALLDATE%
-1792827621
+1797303654
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/39911451195/job/120275168161)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/49109930351/job/151067095193)
 
 %SIZE%
-1928240
+1925680
 
 %REASON%
 1
