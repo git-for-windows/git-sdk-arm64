@@ -60,7 +60,7 @@ add_library(libgit2::libgit2package SHARED IMPORTED)
 
 set_target_properties(libgit2::libgit2package PROPERTIES
   INTERFACE_INCLUDE_DIRECTORIES "${_IMPORT_PREFIX}/include"
-  INTERFACE_LINK_LIBRARIES "C:/M/msys64/clangarm64/lib/libssl.dll.a;C:/M/msys64/clangarm64/lib/libcrypto.dll.a;C:/M/msys64/clangarm64/lib/libhttp_parser.dll.a;C:/M/msys64/clangarm64/lib/libpcre2-8.dll.a;C:/M/msys64/clangarm64/lib/libssh2.dll.a;C:/M/msys64/clangarm64/lib/libz.dll.a;ws2_32;secur32;-LC:/M/msys64/clangarm64/lib -liconv"
+  INTERFACE_LINK_LIBRARIES "D:/M/msys64/clangarm64/lib/libssl.dll.a;D:/M/msys64/clangarm64/lib/libcrypto.dll.a;D:/M/msys64/clangarm64/lib/libhttp_parser.dll.a;D:/M/msys64/clangarm64/lib/libpcre2-8.dll.a;D:/M/msys64/clangarm64/lib/libssh2.dll.a;D:/M/msys64/clangarm64/lib/libz.dll.a;ws2_32;secur32;-LD:/M/msys64/clangarm64/lib -liconv"
 )
 
 # Load information for each installed configuration.

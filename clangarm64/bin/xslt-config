@@ -1,10 +1,10 @@
 #! /bin/sh
 
-prefix="$(cygpath -m /clangarm64)"
+prefix="$(cygpath -m $(cd "$(dirname "$0")"; pwd -P)/..)"
 exec_prefix=${prefix}
 exec_prefix_set=no
 includedir=${prefix}/include
-libdir=${exec_prefix}/lib
+libdir=${prefix}/lib
 
 usage()
 {
@@ -65,7 +65,7 @@ while test $# -gt 0; do
 	;;
 
     --plugins)
-	echo /clangarm64/lib/libxslt-plugins
+	echo ${libdir}/libxslt-plugins
 	exit 0
 	;;
 
@@ -74,7 +74,7 @@ while test $# -gt 0; do
 	;;
 
     --cflags)
-        cflags="-I${includedir}/libxml2  "
+        cflags="  "
         if test "$includedir" != "/usr/include"; then
             cflags="$cflags -I${includedir}"
         fi
@@ -83,9 +83,9 @@ while test $# -gt 0; do
     --libs)
         if [ "$2" = "--dynamic" ]; then
             shift
-            libs="-lxslt -L${libdir} -lxml2"
+            libs="-lxslt -lxml2"
         else
-            libs="-lxslt -L${libdir} -lxml2  "
+            libs="-lxslt -lxml2  "
         fi
 
         if [ "-L${libdir}" != "-L/usr/lib" -a "-L${libdir}" != "-L/usr/lib64" ]; then

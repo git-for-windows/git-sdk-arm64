@@ -50,7 +50,7 @@ extern "C" {
  * is insignifiant and being able to run xsltpoc -v is useful. On
  * by default unless --without-debug is passed to configure
  */
-#if 0
+#if 1
 #define WITH_XSLT_DEBUG
 #endif
 
@@ -83,7 +83,7 @@ extern "C" {
  * is insignifiant.
  * On by default unless --without-debugger is passed to configure
  */
-#if 0
+#if 1
 #ifndef WITH_DEBUGGER
 #define WITH_DEBUGGER
 #endif
@@ -112,7 +112,7 @@ extern "C" {
 #ifndef WITH_MODULES
 #define WITH_MODULES
 #endif
-#define LIBXSLT_DEFAULT_PLUGINS_PATH() "/clangarm64/lib/libxslt-plugins"
+#define LIBXSLT_DEFAULT_PLUGINS_PATH() ""
 #endif
 
 /**
