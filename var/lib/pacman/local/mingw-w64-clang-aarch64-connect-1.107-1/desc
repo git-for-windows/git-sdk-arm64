@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-connect
 
 %VERSION%
-1.106-1
+1.107-1
 
 %BASE%
 mingw-w64-connect
@@ -17,13 +17,13 @@ https://github.com/gotoh/ssh-connect
 any
 
 %BUILDDATE%
-1795508299
+1797389180
 
 %INSTALLDATE%
-1795863645
+1797415607
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/45354509726/job/138308884960)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/49703994133/job/153107992720)
 
 %SIZE%
 127065
