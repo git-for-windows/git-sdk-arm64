@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-libgit2
 
 %VERSION%
-1.9.8-1
+1.9.8-2
 
 %BASE%
 mingw-w64-libgit2
@@ -17,13 +17,13 @@ https://libgit2.org/
 any
 
 %BUILDDATE%
-1797342311
+1797703078
 
 %INSTALLDATE%
-1797390081
+1797735690
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/49553926440/job/152575303240)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/50517049837/job/155873829221)
 
 %SIZE%
 6090490
@@ -46,7 +46,6 @@ mingw-w64-clang-aarch64-libssh2
 mingw-w64-clang-aarch64-pcre2
 mingw-w64-clang-aarch64-zlib
 mingw-w64-clang-aarch64-openssl
-mingw-w64-clang-aarch64-ca-certificates
 
 %XDATA%
 pkgtype=split

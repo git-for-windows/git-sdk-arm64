@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-openssl
 
 %VERSION%
-4.1.1-2
+4.1.1-3
 
 %BASE%
 mingw-w64-openssl
@@ -17,13 +17,13 @@ https://openssl-library.org
 any
 
 %BUILDDATE%
-1796354205
+1797701211
 
 %INSTALLDATE%
-1796469474
+1797735690
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/47245490768/job/144747585158)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/50517049837/job/155873829221)
 
 %SIZE%
 58549529
@@ -38,7 +38,7 @@ spdx:Apache-2.0
 sha256
 pgp
 
-%OPTDEPENDS%
+%DEPENDS%
 mingw-w64-clang-aarch64-ca-certificates
 
 %XDATA%
