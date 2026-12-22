@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-gnutls
 
 %VERSION%
-3.8.14-2
+3.8.14-3
 
 %BASE%
 mingw-w64-gnutls
@@ -17,16 +17,16 @@ https://www.gnutls.org/
 any
 
 %BUILDDATE%
-1797736079
+1797830227
 
 %INSTALLDATE%
-1797822024
+1797908415
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/50573375629/job/156050177343)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/50733751457/job/156553351147)
 
 %SIZE%
-14124128
+14120034
 
 %REASON%
 1
