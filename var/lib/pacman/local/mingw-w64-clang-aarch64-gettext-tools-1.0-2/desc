@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-gettext-tools
 
 %VERSION%
-1.0-1
+1.0-2
 
 %BASE%
 mingw-w64-gettext
@@ -17,16 +17,16 @@ https://www.gnu.org/software/gettext/
 any
 
 %BUILDDATE%
-1769861917
+1798433628
 
 %INSTALLDATE%
-1770007911
+1798513302
 
 %PACKAGER%
-CI (msys2/msys2-autobuild/59a03c95/21544284235)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/52227126987/job/161506240801)
 
 %SIZE%
-30152963
+29911321
 
 %LICENSE%
 spdx:GPL-3.0-or-later
@@ -48,7 +48,7 @@ mingw-w64-clang-aarch64-libiconv
 mingw-w64-clang-aarch64-gettext<=0.22.4-3
 
 %PROVIDES%
-mingw-w64-clang-aarch64-gettext=1.0-1
+mingw-w64-clang-aarch64-gettext=1.0-2
 
 %XDATA%
 pkgtype=split

@@ -2,7 +2,7 @@
 mingw-w64-clang-aarch64-p11-kit
 
 %VERSION%
-0.26.6-1
+0.26.6-2
 
 %BASE%
 mingw-w64-p11-kit
@@ -17,16 +17,16 @@ https://p11-glue.freedesktop.org/p11-kit.html
 any
 
 %BUILDDATE%
-1794571692
+1798390438
 
 %INSTALLDATE%
-1794648875
+1798513302
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/43419563691/job/131865860166)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/52140500277/job/161228092379)
 
 %SIZE%
-3953885
+3950813
 
 %REASON%
 1
