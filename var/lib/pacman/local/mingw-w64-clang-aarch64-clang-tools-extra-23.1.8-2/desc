@@ -1,0 +1,46 @@
+%NAME%
+mingw-w64-clang-aarch64-clang-tools-extra
+
+%VERSION%
+23.1.8-2
+
+%BASE%
+mingw-w64-llvm
+
+%DESC%
+Extra tools built using Clang's tooling APIs (mingw-w64)
+
+%URL%
+https://clang.llvm.org/
+
+%ARCH%
+any
+
+%BUILDDATE%
+1798506454
+
+%INSTALLDATE%
+1798599672
+
+%PACKAGER%
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/52422038545/job/162160142682)
+
+%SIZE%
+141449222
+
+%GROUPS%
+mingw-w64-clang-aarch64-toolchain
+
+%LICENSE%
+spdx:Apache-2.0 WITH LLVM-exception
+
+%VALIDATION%
+sha256
+pgp
+
+%DEPENDS%
+mingw-w64-clang-aarch64-clang=23.1.8
+
+%XDATA%
+pkgtype=split
+
